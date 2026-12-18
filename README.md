@@ -21,7 +21,7 @@
 | **Bases de datos** | [![Bases de datos](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev) |
 | **Videojuegos y móvil** | [![Videojuegos y móvil](https://skillicons.dev/icons?i=unity,cs,androidstudio)](https://skillicons.dev) |
 | **CMS y e-commerce** | [![WordPress](https://skillicons.dev/icons?i=wordpress)](https://skillicons.dev) <img src="https://cdn.simpleicons.org/prestashop" width="48" height="48" alt="PrestaShop"> |
-| **Herramientas** | [![Herramientas](https://skillicons.dev/icons?i=git,github,idea,vscode,eclipse)](https://skillicons.dev) |
+| **Herramientas** | [![Herramientas](https://skillicons.dev/icons?i=git,github,idea,vscode,docker,eclipse)](https://skillicons.dev) |
 
 ---
 
